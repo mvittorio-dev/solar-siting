@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "solar-siting: Terrain-aware solar potential and siting suitability: DEM slope/aspect, clear-sky irradiance, multi-criteria and ML siting for energy policy"
+authors:
+  - family-names: Vittorio
+    given-names: Michele
+    affiliation: "Center for Analytics, University of New Haven"
+version: 0.1.0
+date-released: "2026-12-01"
+license: MIT
+repository-code: "https://github.com/micvittorio-unh/solar-siting"
+keywords: ["solar-energy", "renewable-energy", "gis", "energy-policy", "dem", "multi-criteria-analysis", "machine-learning", "climate"]
