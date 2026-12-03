@@ -2,7 +2,7 @@
 
 **Solar potential at two scales: terrain-aware ground-mount siting (DEM → irradiation → energy yield, LCOE, multi-criteria suitability, ML siting model) and rooftop potential per building from LiDAR surface models.**
 
-![CI](https://github.com/micvittorio-unh/solar-siting/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/mvittorio-dev/solar-siting/actions/workflows/ci.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
 ![demo](docs/figures/solar_siting.png)
@@ -87,4 +87,4 @@ The terrain screening uses panel tilt equal to terrain slope and ignores horizon
 See [`CITATION.cff`](CITATION.cff). MIT-licensed.
 
 ---
-Developed by **Michele Vittorio**, Center for Analytics, University of New Haven.
+Developed by **Michele Vittorio**.
