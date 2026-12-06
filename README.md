@@ -106,11 +106,11 @@ The writers are in `solarsiting.geoout` (`write_geotiff`, `write_vector`, `polyg
   The slope and aspect finite-difference scheme used in `terrain.py`, which drives the tilted-surface irradiance.
 - Liu, B. Y. H., & Jordan, R. C. (1963). The long-term average performance of flat-plate solar-energy collectors. *Solar Energy*, 7(2), 53–74. https://doi.org/10.1016/0038-092X(63)90006-9
   The isotropic-sky model for transposing horizontal irradiance onto tilted panels in `sun.py`.
-- Haurwitz, B. (1945). Insolation in relation to cloudiness and cloud density. *Journal of Meteorology*, 2, 154–166.
+- Haurwitz, B. (1945). Insolation in relation to cloudiness and cloud density. *Journal of Meteorology*, 2(3), 154–166. https://doi.org/10.1175/1520-0469(1945)002<0154:IIRTCA>2.0.CO;2
   The clear-sky irradiance model used when no measured irradiance is available.
 - Saaty, T. L. (1980). *The Analytic Hierarchy Process*. McGraw-Hill.
   The Analytic Hierarchy Process behind the pairwise weighting of siting criteria in `suitability.py`.
-- Al Garni, H. Z., & Awasthi, A. (2017). Solar PV power plant site selection using a GIS-AHP based approach with application in Saudi Arabia. *Applied Energy*, 206, 1225–1240.
+- Al Garni, H. Z., & Awasthi, A. (2017). Solar PV power plant site selection using a GIS-AHP based approach with application in Saudi Arabia. *Applied Energy*, 206, 1225–1240. https://doi.org/10.1016/j.apenergy.2017.10.024
   A worked GIS-AHP solar site-selection study with the same criteria structure (terrain, irradiance, distance to grid and roads, exclusions).
 
 ## Citation and license
