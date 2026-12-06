@@ -74,6 +74,32 @@ Typical inputs: USGS 3DEP or state LiDAR (1 m DSM) and Microsoft / OpenStreetMap
 
 The terrain screening uses panel tilt equal to terrain slope and ignores horizon shading. For project-level design, use measured TMY data and a full PV model such as pvlib, SAM or PVsyst.
 
+## Maps and GIS files
+
+`python examples/gis_outputs.py` writes the results as standard GIS files and draws the map below. Copies are in [`docs/sample_outputs/`](docs/sample_outputs/) (synthetic terrain on a 30 m grid, placed in UTM zone 18N near the Connecticut shore).
+
+![map](docs/figures/solar_sites_map.png)
+
+| File | Contents |
+|---|---|
+| [`solar.tif`](docs/sample_outputs/solar.tif) | bands: dem, slope_deg, poa_kwh_m2, capacity_factor, lcoe_usd_kwh, ahp_suitability, ml_probability |
+| [`candidate_sites.gpkg`](docs/sample_outputs/candidate_sites.gpkg) | contiguous areas in the top 10% of suitability, with mean yield, LCOE and area in hectares |
+
+The GeoTIFFs are tiled and compressed, with overviews and named bands. GeoPackages can hold several layers. Both open directly in ArcGIS Pro (Add Data, or drag into the map), QGIS (Layer > Add Layer, or drag and drop) and GeoLibre, and in Python:
+
+```python
+import rasterio
+with rasterio.open("docs/sample_outputs/solar.tif") as src:
+    print(src.crs, src.descriptions)
+    band1 = src.read(1)
+
+import geopandas as gpd
+print(gpd.list_layers("docs/sample_outputs/candidate_sites.gpkg"))
+gdf = gpd.read_file("docs/sample_outputs/candidate_sites.gpkg")
+```
+
+The writers are in `solarsiting.geoout` (`write_geotiff`, `write_vector`, `polygons_from_labels`), so you can produce the same outputs from your own data. They need `pip install ".[gis]"` (rasterio, geopandas, pyarrow).
+
 ## References
 
 - Horn, B. K. P. (1981). Hill shading and the reflectance map. *Proceedings of the IEEE*, 69(1), 14–47. https://doi.org/10.1109/PROC.1981.11918
