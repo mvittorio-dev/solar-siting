@@ -10,3 +10,9 @@ data/raw/
 .DS_Store
 .description
 .topics
+
+# shipped real-data sample and sample outputs are kept
+!data/wiltshire/*.tif
+!data/wiltshire/rooftop/*.tif
+!docs/sample_outputs/*.tif
+!docs/sample_outputs/*/*.tif

@@ -5,7 +5,7 @@ authors:
   - family-names: Vittorio
     given-names: Michele
     orcid: "https://orcid.org/0000-0002-4980-8452"
-version: 0.1.0
+version: 0.2.0
 date-released: "2026-12-01"
 license: MIT
 repository-code: "https://github.com/mvittorio-dev/solar-siting"
