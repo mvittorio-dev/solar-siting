@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "solar-siting"
 version = "0.1.0"
-description = "Terrain-aware solar potential and siting suitability: DEM slope/aspect, clear-sky irradiance, multi-criteria and ML siting for energy policy"
+description = "Solar potential and siting: DEM-based irradiation, yield, LCOE, multi-criteria and ML suitability, plus rooftop potential from LiDAR"
 readme = "README.md"
 license = {text = "MIT"}
 authors = [{name = "Michele Vittorio"}]
