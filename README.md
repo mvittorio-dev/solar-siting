@@ -223,6 +223,10 @@ gdf = gpd.read_file("docs/sample_outputs/candidate_sites.gpkg")
 
 The writers are in `solarsiting.geoout` (`write_geotiff`, `write_vector`, `polygons_from_labels`), so you can produce the same outputs from your own data. They need `pip install ".[gis]"` (rasterio, geopandas, pyarrow).
 
+## Learning with this repo
+
+If you are studying GIS site selection or energy planning, this repo doubles as a course module: sun and terrain, LCOE and the cost of capital, AHP and how robust a shortlist really is, and the policy questions a model cannot answer. The questions and exercises are in [LEARNING.md](LEARNING.md), with answer sketches you can open after trying them. Corrections and better answers are welcome.
+
 ## References
 
 - Horn, B. K. P. (1981). Hill shading and the reflectance map. *Proceedings of the IEEE*, 69(1), 14–47. https://doi.org/10.1109/PROC.1981.11918
